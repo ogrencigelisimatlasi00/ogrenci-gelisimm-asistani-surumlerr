@@ -1,2 +1,2 @@
-#ogrencigelisimasistani
-Öğrenci Gelişim Asistanı Güncellemeler
+#ogrencigelisimatlası
+Öğrenci Gelişim Atlası Güncellemeler
