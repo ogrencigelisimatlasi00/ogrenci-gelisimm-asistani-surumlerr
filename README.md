@@ -1,2 +1,2 @@
-# -reci-geli-im-asistan--s-r-mler
+#ogrencigelisimasistani
 Öğrenci Gelişim Asistanı Güncellemeler
